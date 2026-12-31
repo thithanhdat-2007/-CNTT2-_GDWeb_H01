@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Đặt lịch chụp – Khoảnh Khắc Studio</title>
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, liên kết css/style.css -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Khoảnh Khắc Studio</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html#bo-anh">Bộ ảnh</a></li>
+          <li><a href="index.html#goi-chup">Gói chụp</a></li>
+          <li><a href="dat-lich.html">Đặt lịch</a></li>
+        </ul>
+      </nav>
+      <div class="social">
+        <a href="https://www.facebook.com/khoanhkhac.demo" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/khoanhkhac.demo">Instagram</a>
+        <a href="https://www.tiktok.com/@khoanhkhac.demo">TikTok</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Đặt lịch chụp</h1>
+    <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action cho form -->
+    <form class="booking-form">
+      <p>
+        <label for="ho-ten">Tên cô dâu, chú rể</label>
+        <input type="text" id="ho-ten" name="ho_ten" required maxlength="50">
+      </p>
+      <p>
+        <label for="">Số điện thoại</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô dien_thoai -->
+      </p>
+      <p>
+        <label for="ngay-chup">Ngày chụp</label>
+        <input type="date" id="ngay-chup" name="ngay_chup" required>
+      </p>
+      <p>
+        <label for="">Gói chụp</label>
+        <select id="goi" name="goi">
+          <option value="">-- Chọn --</option>
+          <!-- HOAN_THIEN (Mục 4.3): điền for, thêm required cho select và 3 option -->
+        </select>
+      </p>
+      <p>
+        <label for="">Số người đi kèm</label>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, viết ô so_nguoi -->
+      </p>
+      <p>
+        Địa điểm:
+        <input type="radio" id="dia-diem-studio" name="dia_diem" value="studio" checked> <label for="dia-diem-studio">Studio</label>
+        <!-- HOAN_THIEN (Mục 4.3): radio Ngoại cảnh, Cả hai -->
+      </p>
+      <p>
+        Thêm:
+        <input type="checkbox" id="them-album" name="them" value="album"> <label for="them-album">Album in</label>
+        <input type="checkbox" id="them-video" name="them" value="video"> <label for="them-video">Video ngắn</label>
+      </p>
+      <p>
+        <label for="">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" rows="4"></textarea>
+        <!-- HOAN_THIEN (Mục 4.3): điền for, thêm maxlength="250" cho textarea -->
+      </p>
+      <p>
+        <!-- HOAN_THIEN (Mục 4.3): nút gửi -->
+      </p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-col">
+          <h3>Khoảnh Khắc Studio</h3>
+          <p>Khoảnh Khắc Studio – 15 Lý Quốc Sư, Hà Nội</p>
+          <p>Theo dõi chúng tôi trên mạng xã hội ở đầu trang.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Bản tin</h3>
+          <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+          <form class="newsletter">
+            <label for="">Nhận ưu đãi qua email</label>
+            <input type="email" id="email-tin" placeholder="email@vidu.com">
+            <button type="submit">Đăng ký</button>
+          </form>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>
